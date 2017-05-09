@@ -9,7 +9,7 @@
 * Matched-field processing, geoacoustic inversion, and source signature recovery of blue whale vocalizations
 * Write a report on Google Docs documentating on what we found useful and which approach we can incorporate to our project.
 
-**Week 5:** Finish detection algorithm using DFT and averages. Run the algorithm on testing data. Compare and calculate the error rate with the expected results. Record results to Google Docs and Google Sheets. 
+**Week 5:** Finish detection algorithm using peaks and averages. Run the algorithm on testing data. Compare and calculate the error rate with the expected results. Record results to Google Docs and Google Sheets. 
 
 **Week 6:** Finish detection algorithm using Teager-Kaiser energy operator analysis. Run the algorithm on testing data. Compare and calculate the error rate with the expected results. Record results to Google Docs and Google Sheets.
 
