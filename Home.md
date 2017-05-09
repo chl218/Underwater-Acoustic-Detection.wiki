@@ -7,8 +7,8 @@ To help study the long term trends of marine life, our project is to record and 
 ## Contents
 | Team 1 | Shared | Team 2 |
 |:------ | :----: | ------:|
-| | [Team Members](https://github.com/rkwagner/AcousticAquaDetection/wiki/Team-Members "Both Groups' Members") | |
-| | [Project Specifications](https://github.com/rkwagner/AcousticAquaDetection/wiki/Project-Specifications "Specifications") | |
+| | [Team Members](https://github.com/chl218/Underwater-Acoustic-Detection/wiki/Team-Members "Both Groups' Members") | |
+| | [Project Specifications](https://github.com/chl218/Underwater-Acoustic-Detection/wiki/Project-Specifications "Specifications") | |
 | Setup Instructions | | Setup Instructions |
 | Project Code | | Project Code |
 | | [Oral Update](https://docs.google.com/presentation/d/1XHCQ0EzVIRHAQ004qh2xPEK3C3RlwQbnCX2yzGPjzP8/edit?usp=sharing "Oral Project Update Slides") | |
