@@ -10,10 +10,10 @@ We will apply discrete Fourier transformation to out acoustic data, then we will
 
 To analyze our data more accurately, we will then use the Teager-Kaiser operator to measure the energy of our sound waves, which will provide us additional data if have encountered a fish call or not.
 
-## Team members and their roles
-Chao (Jack) Li - developer
-Jiashen Wang - developer
-Ryan Wagner - developer
+## Team members and their roles  
+Chao (Jack) Li - developer  
+Jiashen Wang - developer  
+Ryan Wagner - developer  
 
 ## Project Objectives, Milestones, and Major Deliverables
 
