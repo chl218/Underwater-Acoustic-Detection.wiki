@@ -96,7 +96,7 @@ _Our documentation will be on Google Docs due to its flexibility and share-abili
 
 ### Weekly Milestones
 **Week 4:**  
-_Familiar ourselves with the following list of research papers on acoustic detections._  
+_Familiarize ourselves with the following list of research papers on acoustic detections:_  
 - Recognizing transient low-frequency whale sounds by spectrogram correlation
 - A method for detecting whistles, moans, and other frequency contour sounds
 - Detection, Classification, and Localization of Cetaceans by groups at the Scripps Institution of Oceanography and San Diego State University (2003-2013)
@@ -106,7 +106,10 @@ _Familiar ourselves with the following list of research papers on acoustic detec
 Write a report on Google Docs documentating on what we found useful and which approach we can incorporate to our project.
 
 **Week 5:**  
-Finish detection algorithm using DFT and averages. Run the algorithm on testing data. Compare and calculate the error rate with the expected results. Record results to Google Docs and Google Sheets. 
+- Finish detection algorithm using DFT and averages. 
+- Run the algorithm on testing data. 
+- Compare and calculate the error rate with the expected results. 
+- Record results to Google Docs and Google Sheets. 
 
 **Week 6:**  
 Finish detection algorithm using Teager-Kaiser energy operator analysis. Run the algorithm on testing data. Compare and calculate the error rate with the expected results. Record results to Google Docs and Google Sheets.
