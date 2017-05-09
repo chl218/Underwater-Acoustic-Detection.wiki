@@ -2,6 +2,10 @@
 
 ## Project Objectives, Milestones, and Major Deliverables
 
+**Two Big Key Milestones**  
+- Create software version of our detection algorithm in MATLAB
+- Translate our software solution into a hardware in Vivado HLS, this will be in real-time.
+
 ### Signal detection algorithm using averages in MATLAB.
 - Developers: Jack, Jiashen
 - Deliver date: May 7th
