@@ -1,0 +1,18 @@
+# Acoustic Life Detection Wiki
+### CSE 145 / 237D 
+
+## Description (From Specification)
+To help study the long term trends of marine life, our project is to record and classify fish acoustics in the Gulf of Mexico. This project has two parts, the first part is to build an acoustic signal detection algorithm to filter out the background noise from the actual fish calls with the use of high-pass filter, discrete Fourier transformation, and Teager-Kaiser energy operator. The second part is to further filter out the false positive calls as well as labeling the species of the fish with convolutional neural network. This project will provide a framework to detect and classify fish acoustics for researchers to predict the trends marine lives. 
+
+## Contents
+| Team 1 | Shared | Team 2 |
+|:------ | :----: | ------:|
+| | [Team Members](https://github.com/rkwagner/AcousticAquaDetection/wiki/Team-Members "Both Groups' Members") | |
+| | [Project Specifications](https://github.com/rkwagner/AcousticAquaDetection/wiki/Project-Specifications "Specifications") | |
+| Setup Instructions | | Setup Instructions |
+| Project Code | | Project Code |
+| | [Oral Update](https://docs.google.com/presentation/d/1XHCQ0EzVIRHAQ004qh2xPEK3C3RlwQbnCX2yzGPjzP8/edit?usp=sharing "Oral Project Update Slides") | |
+| Milestone Report | | Milestone Report |
+| Final Oral Update | | Final Oral Update |
+| | Final Video | |
+| | Final Report | |
