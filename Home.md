@@ -14,7 +14,7 @@ The following is the work as completed by team 1.
 | Setup Instructions | | Setup Instructions |
 | Project Code | | Project Code |
 | | [Oral Update](https://docs.google.com/presentation/d/1XHCQ0EzVIRHAQ004qh2xPEK3C3RlwQbnCX2yzGPjzP8/edit?usp=sharing "Oral Project Update Slides") | |
-| [Milestone Report](https://github.com/chl218/Underwater-Acoustic-Detection/wiki/3.-Milestone-Report "Team 1 Milestone Report") | | Milestone Report |
+| [Milestone Report](https://github.com/chl218/Underwater-Acoustic-Detection/wiki/4.-Milestone-Report "Team 1 Milestone Report") | | Milestone Report |
 | Final Oral Update | | Final Oral Update |
 | | Final Video | |
 | | Final Report | | -->
