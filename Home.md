@@ -12,7 +12,7 @@ To help study the long term trends of marine life, our project is to record and 
 | Setup Instructions | | Setup Instructions |
 | Project Code | | Project Code |
 | | [Oral Update](https://docs.google.com/presentation/d/1XHCQ0EzVIRHAQ004qh2xPEK3C3RlwQbnCX2yzGPjzP8/edit?usp=sharing "Oral Project Update Slides") | |
-| Milestone Report | | Milestone Report |
+| [Milestone Report](https://github.com/chl218/Underwater-Acoustic-Detection/wiki/3.-Milestone-Report "Team 1 Milestone Report") | | Milestone Report |
 | Final Oral Update | | Final Oral Update |
 | | Final Video | |
 | | Final Report | |
