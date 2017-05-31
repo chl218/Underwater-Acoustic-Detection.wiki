@@ -24,7 +24,7 @@ The following is the work as completed by team 1.
 2. [Project Specifications](https://github.com/chl218/Underwater-Acoustic-Detection/wiki/2.-Project-Specifications "Specifications")
 3. [Oral Update](https://docs.google.com/presentation/d/1XHCQ0EzVIRHAQ004qh2xPEK3C3RlwQbnCX2yzGPjzP8/edit?usp=sharing "Oral Project Update Slides")
 4. [Milestone Report](https://github.com/chl218/Underwater-Acoustic-Detection/wiki/3.-Milestone-Report "Team 1 Milestone Report")
-5. [Final Oral Update](https://docs.google.com/a/eng.ucsd.edu/presentation/d/1aMh3TyvxDEqABB9Jj_vYf_9XKcK7ebsvsmMrLphCo8o/edit?usp=sharing "Final Oral Update")
+5. [Final Oral Update](https://docs.google.com/presentation/d/1GzF-qDqkt1azY_QP0VzSopcCoXLFhawQCq5318KL5AM/edit?usp=sharing "Final Oral Update")
 6. Final Video
 7. Final Report
 8. Setup Instructions
