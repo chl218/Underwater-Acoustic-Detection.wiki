@@ -26,6 +26,4 @@ The following is the work as completed by team 1.
 4. [Milestone Report](https://github.com/chl218/Underwater-Acoustic-Detection/wiki/3.-Milestone-Report "Team 1 Milestone Report")
 5. [Final Oral Update](https://docs.google.com/presentation/d/1GzF-qDqkt1azY_QP0VzSopcCoXLFhawQCq5318KL5AM/edit?usp=sharing "Final Oral Update")
 6. Final Video
-7. Final Report
-8. Setup Instructions
-9. Project Code
+7. [Final Report](https://docs.google.com/document/d/1Az4x_AWlA1bL30dubjB9UBTSbZuG7a5CkYXt39QHj1Q/edit?usp=sharing "Final Report")
